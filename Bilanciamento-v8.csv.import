@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bmsjuhrc08unh"
+
+[deps]
+
+files=["res://Bilanciamento-v8.Nome.translation", "res://Bilanciamento-v8.Costo.translation", "res://Bilanciamento-v8.ATK.translation", "res://Bilanciamento-v8.HP.translation", "res://Bilanciamento-v8.Descrizione.translation"]
+
+source_file="res://Bilanciamento-v8.csv"
+dest_files=["res://Bilanciamento-v8.Nome.translation", "res://Bilanciamento-v8.Costo.translation", "res://Bilanciamento-v8.ATK.translation", "res://Bilanciamento-v8.HP.translation", "res://Bilanciamento-v8.Descrizione.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
