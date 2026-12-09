@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dko1xeisexhhg"]
+
+[ext_resource type="Script" uid="uid://d1ci1fdhmlqrk" path="res://Game/General/structure_slot_3d.gd" id="1_script"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_slot"]
+size = Vector3(1.1, 0.03, 1.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape_slot"]
+size = Vector3(1.1, 0.18, 1.1)
+
+[node name="StructureSlot3D" type="Area3D" unique_id=1414995654]
+script = ExtResource("1_script")
+
+[node name="SlotMesh" type="MeshInstance3D" parent="." unique_id=1229759520]
+mesh = SubResource("BoxMesh_slot")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2140127780]
+shape = SubResource("BoxShape_slot")
+
+[node name="SpawnPoint" type="Marker3D" parent="." unique_id=2057629150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 0)

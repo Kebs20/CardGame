@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://butq580fjr5ql"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_e3ssi"]
+[ext_resource type="PackedScene" uid="uid://bdvex4umnpoke" path="res://Game/Units/Slime/slime_unit.tscn" id="2_uvce1"]
+
+[resource]
+script = ExtResource("1_e3ssi")
+card_name = "Slime"
+description = "Fusion dopo 2 Ooze. Charge 2: crea Mini Slime."
+attack = 1
+health = 3
+cost = 1
+summon_scene = ExtResource("2_uvce1")
+metadata/_custom_type_script = "uid://d1wmi85hsm1u0"

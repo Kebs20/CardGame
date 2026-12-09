@@ -1,0 +1,338 @@
+[
+  [
+    "night_bat",
+    "Pipistrello Notturno",
+    2,
+    2,
+    1,
+    "Volante. Attacco rapido nel tuo combattimento.",
+    [
+      "Flying",
+      "Quick Strike"
+    ],
+    50,
+    false,
+    [],
+    "wing"
+  ],
+  [
+    "marsh_spearman",
+    "Lanciere Palustre",
+    2,
+    2,
+    2,
+    "Anfibio: combatte anche nella lane acquatica.",
+    [
+      "Amphibious"
+    ],
+    0,
+    false,
+    [],
+    "spear"
+  ],
+  [
+    "bone_hexer",
+    "Stregone d’Ossa",
+    4,
+    2,
+    3,
+    "Supporto. Quando attacca: il primo nemico della lane perde 1 ATK per il round.",
+    [],
+    0,
+    true,
+    [
+      [
+        "BUFF",
+        "ENEMY_FRONT",
+        -1,
+        "ATTACK",
+        1
+      ]
+    ],
+    "magic"
+  ],
+  [
+    "ember_imp",
+    "Folletto delle Braci",
+    3,
+    2,
+    2,
+    "Supporto. Quando entra: 1 danno al primo nemico della lane.",
+    [],
+    0,
+    true,
+    [
+      [
+        "DAMAGE",
+        "ENEMY_FRONT",
+        1,
+        "PLAY",
+        0
+      ]
+    ],
+    "fire"
+  ],
+  [
+    "reef_brute",
+    "Bruto della Scogliera",
+    3,
+    3,
+    4,
+    "Anfibio. Attacca dopo le truppe normali.",
+    [
+      "Amphibious"
+    ],
+    -100,
+    false,
+    [],
+    "club"
+  ],
+  [
+    "tide_hunter",
+    "Cacciatore di Marea",
+    3,
+    2,
+    2,
+    "Anfibio e Supporto. Da BACK protetto colpisce un nemico casuale.",
+    [
+      "Amphibious"
+    ],
+    0,
+    true,
+    [],
+    "spear"
+  ],
+  [
+    "puffer_sapper",
+    "Guastatore Palla",
+    4,
+    2,
+    3,
+    "Anfibio e Supporto. Alla morte: 1 danno ai nemici della lane.",
+    [
+      "Amphibious"
+    ],
+    0,
+    true,
+    [
+      [
+        "DAMAGE",
+        "ENEMY_LANE",
+        1,
+        "DEATH",
+        0
+      ]
+    ],
+    "bomb"
+  ],
+  [
+    "horn_guardian",
+    "Guardiano Cornuto",
+    6,
+    5,
+    6,
+    "Lento. Quando attacca: 1 danno extra alla struttura nemica della lane.",
+    [],
+    -100,
+    false,
+    [
+      [
+        "DAMAGE",
+        "ENEMY_STRUCTURE",
+        1,
+        "ATTACK",
+        0
+      ]
+    ],
+    "hammer"
+  ],
+  [
+    "quill_duelist",
+    "Duellante Spinoso",
+    1,
+    1,
+    2,
+    "Attacco rapido: agisce prima delle truppe normali nel tuo combattimento.",
+    [
+      "Quick Strike"
+    ],
+    50,
+    false,
+    [],
+    "sword"
+  ],
+  [
+    "bamboo_master",
+    "Maestro del Bambu",
+    3,
+    2,
+    3,
+    "Inizio round: recupera 1 HP, senza superare la vita massima.",
+    [],
+    0,
+    false,
+    [
+      [
+        "HEAL",
+        "SELF",
+        1,
+        "ROUND_START",
+        0
+      ]
+    ],
+    "staff"
+  ],
+  [
+    "redcap_smith",
+    "Fabbro Cremisi",
+    2,
+    1,
+    2,
+    "Quando entra: la prima creatura alleata della lane ottiene +1 ATK.",
+    [],
+    0,
+    false,
+    [
+      [
+        "BUFF",
+        "ALLY_FRONT",
+        1,
+        "PLAY",
+        0
+      ]
+    ],
+    "hammer"
+  ],
+  [
+    "amber_slinger",
+    "Fromboliere Ambra",
+    3,
+    3,
+    1,
+    "Supporto fragile. Da BACK protetto colpisce un nemico casuale.",
+    [],
+    0,
+    true,
+    [],
+    "sling"
+  ],
+  [
+    "moss_tortoise",
+    "Testuggine Muschiosa",
+    3,
+    1,
+    6,
+    "Anfibio. Grande resistenza; attacca dopo le truppe normali.",
+    [
+      "Amphibious"
+    ],
+    -100,
+    false,
+    [],
+    "shell"
+  ],
+  [
+    "widow",
+    "Vedova Viola",
+    3,
+    1,
+    3,
+    "Quando attacca: avvelena il primo nemico della lane, 1 danno per 2 fine round.",
+    [],
+    0,
+    false,
+    [
+      [
+        "POISON",
+        "ENEMY_FRONT",
+        1,
+        "ATTACK",
+        2
+      ]
+    ],
+    "bite"
+  ],
+  [
+    "hive_sentinel",
+    "Sentinella dell’Alveare",
+    3,
+    2,
+    3,
+    "Volante: può combattere anche sopra l’acqua.",
+    [
+      "Flying"
+    ],
+    0,
+    false,
+    [],
+    "wing"
+  ],
+  [
+    "frill_trickster",
+    "Ingannatore Crestato",
+    3,
+    2,
+    3,
+    "Quando entra: il primo nemico della lane perde 2 ATK per il round.",
+    [],
+    0,
+    false,
+    [
+      [
+        "BUFF",
+        "ENEMY_FRONT",
+        -2,
+        "PLAY",
+        1
+      ]
+    ],
+    "hiss"
+  ],
+  [
+    "sand_viper",
+    "Vipera delle Dune",
+    2,
+    2,
+    1,
+    "Quando attacca: avvelena il primo nemico della lane, 1 danno a fine round.",
+    [],
+    0,
+    false,
+    [
+      [
+        "POISON",
+        "ENEMY_FRONT",
+        1,
+        "ATTACK",
+        1
+      ]
+    ],
+    "bite"
+  ],
+  [
+    "oak_bear",
+    "Orso della Quercia",
+    5,
+    4,
+    6,
+    "Difensore terrestre resistente. Nessun effetto aggiuntivo.",
+    [],
+    0,
+    false,
+    [],
+    "claw"
+  ],
+  [
+    "club_ogre",
+    "Ogre Spaccapietra",
+    6,
+    6,
+    7,
+    "Attacca dopo le truppe normali. Alto costo, colpo pesante.",
+    [],
+    -100,
+    false,
+    [],
+    "club"
+  ]
+]

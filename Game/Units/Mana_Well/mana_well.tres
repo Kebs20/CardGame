@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dupnk4d5sckt7"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://Game/Units/structure_unit_3d.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_script")
+card_name = "Mana Well"
+description = "Dall'inizio del round successivo: +1 Energia finché resta viva."
+card_type = 1
+health = 4
+cost = 3
+summon_scene = ExtResource("2_scene")
+structure_effect = 1
+effect_value = 1

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://u1jfcrtyr7ti"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_fi3ep"]
+[ext_resource type="PackedScene" uid="uid://d3878ie7r3760" path="res://Game/Units/Skeleton/skeleton_unit.tscn" id="2_fi3ep"]
+
+[resource]
+script = ExtResource("1_fi3ep")
+card_name = "Skeleton"
+description = "Unità aggressiva economica: fragile, ma efficiente."
+attack = 2
+health = 2
+cost = 1
+summon_scene = ExtResource("2_fi3ep")
+metadata/_custom_type_script = "uid://d1wmi85hsm1u0"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://bm7fvekpp2bgk"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://Game/Units/Archer_Tower/archer_tower_unit.tscn" id="2_scene"]
+[ext_resource type="Texture2D" uid="uid://b0aeh5tm2o4ps" path="res://Game/Units/Archer_Tower/Tower.png" id="3_tower"]
+
+[resource]
+script = ExtResource("1_script")
+card_name = "Archer Tower"
+description = "Dopo il combat: 1 danno alla prima creatura nemica della lane."
+card_type = 1
+health = 4
+cost = 2
+artwork = ExtResource("3_tower")
+summon_scene = ExtResource("2_scene")
+board_texture = ExtResource("3_tower")
+structure_effect = 2
+effect_value = 1

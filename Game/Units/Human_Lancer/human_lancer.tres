@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://davp0rol243np"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_aqrrg"]
+[ext_resource type="PackedScene" uid="uid://do0ftpt4njgtt" path="res://Game/Units/Human_Lancer/human_lancer_unit.tscn" id="2_s261n"]
+
+[resource]
+script = ExtResource("1_aqrrg")
+card_name = "Lancer"
+description = "3/3 efficiente. Attacca dopo tutte le altre creature."
+attack = 3
+health = 3
+cost = 2
+summon_scene = ExtResource("2_s261n")
+attack_priority = -100
+metadata/_custom_type_script = "uid://d1wmi85hsm1u0"

@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://bcwvek6vlgxli"]
+
+[ext_resource type="Script" uid="uid://b1hrers1gh08c" path="res://Game/Cards/card.gd" id="1_0korm"]
+[ext_resource type="Resource" uid="uid://butq580fjr5ql" path="res://Game/Units/Slime/slime.tres" id="2_ipob6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r4kde"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cdmtq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3g1m8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t35bo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hyxcp"]
+bg_color = Color(0.23392546, 0.23392549, 0.23392531, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Card" type="Button" unique_id=181522362]
+custom_minimum_size = Vector2(220, 320)
+anchor_left = 0.44700003
+anchor_top = 0.23300001
+anchor_right = 0.638
+anchor_bottom = 0.72700006
+offset_left = 0.05596924
+offset_top = 0.015991211
+offset_right = -24.424011
+offset_bottom = -35.664063
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_r4kde")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_cdmtq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_3g1m8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_t35bo")
+autowrap_trim_flags = 0
+script = ExtResource("1_0korm")
+data = ExtResource("2_ipob6")
+
+[node name="Visual" type="Panel" parent="." unique_id=972294754]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(110, 160)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hyxcp")
+
+[node name="Margin" type="MarginContainer" parent="Visual" unique_id=2086056464]
+propagate_maximum_size = false
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 320.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Content" type="Control" parent="Visual/Margin" unique_id=77070006]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="Visual/Margin/Content" unique_id=1063703943]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Artwork" type="TextureRect" parent="Visual/Margin/Content" unique_id=929560061]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DescriptionLabel" type="Label" parent="Visual/Margin/Content" unique_id=1515140477]
+custom_minimum_size = Vector2(0, 84)
+layout_mode = 2
+text = "A small creature
+that loves trouble."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Stats" type="HBoxContainer" parent="Visual/Margin/Content" unique_id=1180536009]
+layout_mode = 2
+
+[node name="AttackLabel" type="Label" parent="Visual/Margin/Content/Stats" unique_id=1267993930]
+layout_mode = 2
+text = "ATK 2"
+
+[node name="Spacer" type="Control" parent="Visual/Margin/Content/Stats" unique_id=581860515]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HealthLabel" type="Label" parent="Visual/Margin/Content/Stats" unique_id=472353472]
+layout_mode = 2
+text = "HP 3"
+
+[node name="CostLabel" type="Label" parent="Visual/Margin/Content" unique_id=37033002]
+layout_mode = 2
+text = "COST: 1"
+horizontal_alignment = 1
+

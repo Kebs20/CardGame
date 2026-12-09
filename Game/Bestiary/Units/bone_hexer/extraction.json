@@ -1,0 +1,130 @@
+{
+  "order": 3,
+  "source": "NHVBOe.gif",
+  "id": "bone_hexer",
+  "faction": 0,
+  "idle_frames": 8,
+  "attack_frames": 12,
+  "duration_ms": 100,
+  "cell_size": 320,
+  "resampled": false,
+  "idle_center": 511,
+  "attack_center": 814,
+  "hit_frame": 5,
+  "body_pixels": 70,
+  "height": 0.84,
+  "flying": false,
+  "source_crop_origins": {
+    "idle": [
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ],
+      [
+        351,
+        0
+      ]
+    ],
+    "attack": [
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ],
+      [
+        654,
+        0
+      ]
+    ]
+  },
+  "source_frame_indices": {
+    "idle": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "attack": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "extraction_revision": 15
+}

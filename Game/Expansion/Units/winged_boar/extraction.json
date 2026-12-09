@@ -1,0 +1,51 @@
+{
+  "gif_source": "D:/Downloads/iWkU1c.gif",
+  "source_size": [
+    1600,
+    256
+  ],
+  "source_frames": 24,
+  "duration_ms": 100,
+  "output_cell": [
+    192,
+    192
+  ],
+  "resampled": false,
+  "idle_frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "attack_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "crop_origin": [
+    928,
+    0
+  ],
+  "note": "Only alpha segmentation; surviving RGB source pixels unchanged. Original shadow and parchment excluded."
+}

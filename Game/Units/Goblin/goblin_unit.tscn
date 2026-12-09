@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://dovo1m1o07atx"]
+
+[ext_resource type="Script" uid="uid://bor07a2rqplj3" path="res://Game/Units/unit_3d.gd" id="1_ait84"]
+[ext_resource type="Texture2D" uid="uid://080yj5pctpt" path="res://Game/Sprites/Goblin/Goblin_Attack.png" id="2_es0qo"]
+[ext_resource type="Texture2D" uid="uid://ci84r4ol8rum3" path="res://Game/Sprites/Goblin/Goblin_Hit.png" id="4_yo4fe"]
+[ext_resource type="Texture2D" uid="uid://tc2moa445scl" path="res://Game/Sprites/Goblin/Goblin_Idle.png" id="5_nj1w2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7o7i1"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gndry"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tk32u"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32i5d"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ydpt4"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(600, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6w7is"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(750, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0vob"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(900, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8n31"]
+atlas = ExtResource("2_es0qo")
+region = Rect2(1050, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmklw"]
+atlas = ExtResource("4_yo4fe")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8eaui"]
+atlas = ExtResource("4_yo4fe")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kskjw"]
+atlas = ExtResource("4_yo4fe")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hagkx"]
+atlas = ExtResource("4_yo4fe")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7iiu2"]
+atlas = ExtResource("5_nj1w2")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oooms"]
+atlas = ExtResource("5_nj1w2")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d4qkw"]
+atlas = ExtResource("5_nj1w2")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gcrqg"]
+atlas = ExtResource("5_nj1w2")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ik31s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7o7i1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gndry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tk32u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32i5d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ydpt4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6w7is")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b0vob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8n31")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmklw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8eaui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kskjw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hagkx")
+}],
+"loop": 0,
+"name": &"hit",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7iiu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oooms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d4qkw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gcrqg")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+}]
+
+[node name="GoblinUnit" type="Node3D" unique_id=801618273]
+script = ExtResource("1_ait84")
+attack_hit_frame = 6
+body_target_height = 0.82
+body_reference_height_px = 30.0
+
+[node name="Sprite" type="AnimatedSprite3D" parent="." unique_id=71331193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+offset = Vector2(0.5, 8)
+pixel_size = 0.024
+billboard = 1
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_ik31s")
+animation = &"attack"
+
+[node name="StatsLabel" type="Label3D" parent="." unique_id=1573177733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.02, 0)
+text = "2 / 3"

@@ -1,0 +1,105 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://Game/Effects/death_dust_3d.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://Game/Effects/Dust_02.png" id="2_dust"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_0"]
+atlas = ExtResource("2_dust")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_1"]
+atlas = ExtResource("2_dust")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_2"]
+atlas = ExtResource("2_dust")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_3"]
+atlas = ExtResource("2_dust")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_4"]
+atlas = ExtResource("2_dust")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_5"]
+atlas = ExtResource("2_dust")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_6"]
+atlas = ExtResource("2_dust")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_7"]
+atlas = ExtResource("2_dust")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_8"]
+atlas = ExtResource("2_dust")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dust_9"]
+atlas = ExtResource("2_dust")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_death_dust"]
+animations = [{
+"frames": [
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_0")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_1")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_2")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_3")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_4")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_5")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_6")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_7")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_8")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dust_9")
+}
+],
+"loop": false,
+"name": &"death",
+"speed": 14.0
+}]
+
+[node name="DeathDust3D" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="Sprite" type="AnimatedSprite3D" parent="."]
+pixel_size = 0.016
+billboard = 1
+no_depth_test = false
+render_priority = 0
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_death_dust")
+animation = &"death"

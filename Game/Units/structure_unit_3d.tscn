@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cpg2hksldda3a" path="res://Game/Units/structure_3d.gd" id="1_script"]
+
+[node name="Structure3D" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="Sprite" type="Sprite3D" parent="."]
+position = Vector3(0, 0.72, 0)
+billboard = 1
+pixel_size = 0.0045
+
+[node name="NameLabel" type="Label3D" parent="."]
+position = Vector3(0, 1.28, 0)
+billboard = 1
+text = "STRUCTURE"
+font_size = 28
+pixel_size = 0.006
+
+[node name="StatsLabel" type="Label3D" parent="."]
+position = Vector3(0, 1.04, 0)
+billboard = 1
+text = "4 HP"
+font_size = 24
+pixel_size = 0.006

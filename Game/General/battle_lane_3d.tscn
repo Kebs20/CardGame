@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bx44jl01x84o2"]
+
+[ext_resource type="Script" uid="uid://b883ul8ue0xku" path="res://Game/General/battle_lane_3d.gd" id="1_xgj3q"]
+[ext_resource type="PackedScene" uid="uid://sjnr8htr8di4" path="res://Game/General/lane_slot_3d.tscn" id="2_yxnnk"]
+
+[node name="BattleLane3d" type="Node3D" unique_id=442492746]
+script = ExtResource("1_xgj3q")
+
+[node name="PlayerBack" parent="." unique_id=1289946957 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.65)
+
+[node name="PlayerMid" parent="." unique_id=1582143307 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.45)
+
+[node name="PlayerFront" parent="." unique_id=1358994296 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.85)
+
+[node name="EnemyBack" parent="." unique_id=1206134241 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.65)
+
+[node name="EnemyMid" parent="." unique_id=1263572110 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.45)
+
+[node name="EnemyFront" parent="." unique_id=291759683 instance=ExtResource("2_yxnnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.85)
+
+[node name="PlayerStructurePoint" type="Marker3D" parent="." unique_id=173102919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.35)
+
+[node name="EnemyStructurePoint" type="Marker3D" parent="." unique_id=138430585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.35)

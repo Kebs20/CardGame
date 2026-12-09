@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cn8uht6lu2bgv"]
+
+[ext_resource type="Script" uid="uid://yk1lbjt6f6g3" path="res://Game/Units/Archer_Tower/archer_tower_3d.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b0aeh5tm2o4ps" path="res://Game/Units/Archer_Tower/Tower.png" id="2_tower"]
+
+[node name="ArcherTower3D" type="Node3D" unique_id=729781925]
+script = ExtResource("1_script")
+
+[node name="Sprite" type="Sprite3D" parent="." unique_id=1000767011]
+offset = Vector2(0, 10)
+pixel_size = 0.006
+billboard = 1
+texture_filter = 0
+texture = ExtResource("2_tower")
+
+[node name="ArcherAnchor" type="Node3D" parent="." unique_id=1229343570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, 0)
+
+[node name="NameLabel" type="Label3D" parent="." unique_id=143369527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96, 0)
+pixel_size = 0.0035
+billboard = 1
+text = "Archer Tower"
+font_size = 18
+
+[node name="StatsLabel" type="Label3D" parent="." unique_id=1589321865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0)
+pixel_size = 0.0035
+billboard = 1
+text = "4 HP"
+font_size = 17

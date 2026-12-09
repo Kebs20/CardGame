@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://x40a4xvc02g7"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_fmu2j"]
+[ext_resource type="PackedScene" uid="uid://dovo1m1o07atx" path="res://Game/Units/Goblin/goblin_unit.tscn" id="2_51aq6"]
+
+[resource]
+script = ExtResource("1_fmu2j")
+card_name = "Goblin"
+description = "Combattente base affidabile: 2 ATK / 3 HP."
+attack = 2
+health = 3
+cost = 2
+summon_scene = ExtResource("2_51aq6")
+metadata/_custom_type_script = "uid://d1wmi85hsm1u0"

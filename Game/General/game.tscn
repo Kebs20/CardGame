@@ -1,0 +1,229 @@
+[gd_scene format=3 uid="uid://dt32p5bnurg7"]
+
+[ext_resource type="Script" uid="uid://11lbjf4a2wwt" path="res://Game/General/game.gd" id="1_wyk6s"]
+[ext_resource type="PackedScene" uid="uid://sjnr8htr8di4" path="res://Game/General/lane_slot_3d.tscn" id="2_uqad4"]
+[ext_resource type="PackedScene" uid="uid://bx44jl01x84o2" path="res://Game/General/battle_lane_3d.tscn" id="3_3k0bu"]
+[ext_resource type="Script" path="res://Game/Terrain/table_tiles_3d.gd" id="4_table_tiles"]
+[ext_resource type="PackedScene" path="res://Game/Presentation/pixel_stage_3d.tscn" id="5_pixel_stage"]
+
+
+[sub_resource type="StyleBoxFlat" id="MapSelectPanelStyle"]
+bg_color = Color(0.085, 0.105, 0.105, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.56, 0.68, 0.57, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+
+[node name="Game" type="Node3D" unique_id=650434699]
+script = ExtResource("1_wyk6s")
+board_camera_fov = 38.0
+board_camera_position = Vector3(-0.4, 8.6, 10.6)
+board_camera_target = Vector3(-0.4, 0.4, -0.2)
+
+[node name="World3D" type="Node3D" parent="." unique_id=1154257458]
+
+[node name="MainCamera" type="Camera3D" parent="World3D" unique_id=989490397]
+transform = Transform3D(1, 0, 0, 0, 0.85589135, 0.5171557, 0, -0.5171557, 0.85589135, 0, 4.22, 7.68)
+current = true
+v_offset = -0.48
+
+[node name="PixelStage" parent="World3D" instance=ExtResource("5_pixel_stage")]
+
+[node name="Sun" type="DirectionalLight3D" parent="World3D"]
+transform = Transform3D(0.8660254, -0.43301272, 0.24999999, 0, 0.49999997, 0.86602545, -0.5, -0.75, 0.43301266, 0, 0, 0)
+light_energy = 0.72
+shadow_enabled = true
+
+[node name="Table" type="StaticBody3D" parent="World3D"]
+
+[node name="TableTiles" type="MeshInstance3D" parent="World3D/Table"]
+position = Vector3(0, 0.291, 0)
+script = ExtResource("4_table_tiles")
+
+[node name="PlayerSlots" type="Node3D" parent="World3D" unique_id=1116885630]
+visible = false
+
+[node name="Slot1" parent="World3D/PlayerSlots" unique_id=1289946957 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0.22, 1)
+
+[node name="Slot2" parent="World3D/PlayerSlots" unique_id=1918634843 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.22, 1)
+
+[node name="Slot3" parent="World3D/PlayerSlots" unique_id=598744854 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.22, 1)
+
+[node name="Slot4" parent="World3D/PlayerSlots" unique_id=1944931680 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0.22, 1)
+
+[node name="EnemySlots" type="Node3D" parent="World3D" unique_id=639520150]
+visible = false
+
+[node name="Slot1" parent="World3D/EnemySlots" unique_id=1580835740 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0.22, -1)
+
+[node name="Slot2" parent="World3D/EnemySlots" unique_id=238166912 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.22, -1)
+
+[node name="Slot3" parent="World3D/EnemySlots" unique_id=2039360907 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.22, -1)
+
+[node name="Slot4" parent="World3D/EnemySlots" unique_id=1529887581 instance=ExtResource("2_uqad4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0.22, -1)
+
+[node name="Lanes" type="Node3D" parent="World3D" unique_id=1028173962]
+
+[node name="Lane1" parent="World3D/Lanes" unique_id=442492746 instance=ExtResource("3_3k0bu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.315, 0)
+
+[node name="Lane2" parent="World3D/Lanes" unique_id=1341065131 instance=ExtResource("3_3k0bu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.315, 0)
+
+[node name="Lane3" parent="World3D/Lanes" unique_id=1454205358 instance=ExtResource("3_3k0bu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.315, 0)
+
+[node name="Lane4" parent="World3D/Lanes" unique_id=1636806428 instance=ExtResource("3_3k0bu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 0.315, 0)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1181711465]
+
+[node name="ScreenUI" type="Control" parent="UI" unique_id=1934358331]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MapSelection" type="PanelContainer" parent="UI/ScreenUI"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -196.0
+offset_right = 300.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("MapSelectPanelStyle")
+
+[node name="Content" type="VBoxContainer" parent="UI/ScreenUI/MapSelection"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="UI/ScreenUI/MapSelection/Content"]
+layout_mode = 2
+text = "SCEGLI LA MAPPA"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="UI/ScreenUI/MapSelection/Content"]
+layout_mode = 2
+text = "Scegli il campo che apparirà sulla plancia."
+horizontal_alignment = 1
+
+[node name="Choices" type="HBoxContainer" parent="UI/ScreenUI/MapSelection/Content"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="GrassButton" type="Button" parent="UI/ScreenUI/MapSelection/Content/Choices"]
+custom_minimum_size = Vector2(180, 65)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PRATERIA\nSolo terra"
+
+[node name="FordButton" type="Button" parent="UI/ScreenUI/MapSelection/Content/Choices"]
+custom_minimum_size = Vector2(180, 65)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CASCATA\nAcqua riservata"
+tooltip_text = "Solo Volante, Anfibio o Barca nella lane acquatica. Il Cinghiale Alato può occuparla."
+
+[node name="AutumnButton" type="Button" parent="UI/ScreenUI/MapSelection/Content/Choices"]
+custom_minimum_size = Vector2(180, 65)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "AUTUNNO\nSolo terra"
+
+[node name="HandArea" type="MarginContainer" parent="UI/ScreenUI" unique_id=1477545841]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -305.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Hand" type="Control" parent="UI/ScreenUI/HandArea" unique_id=1271406451]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="DragLayer" type="Control" parent="UI/ScreenUI" unique_id=1444425237]
+anchors_preset = 0
+offset_top = 415.0
+offset_right = 1280.0
+offset_bottom = 721.0
+mouse_filter = 2
+
+[node name="EnemyHPLabel" type="Label" parent="UI/ScreenUI" unique_id=1246401265]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 128.0
+offset_bottom = 43.0
+text = "ENEMY HP: 20"
+
+[node name="PlayerHPLabel" type="Label" parent="UI/ScreenUI" unique_id=1342823501]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 670.0
+offset_right = 118.0
+offset_bottom = 693.0
+text = "YOUR HP: 20"
+
+[node name="EnergyLabel" type="Label" parent="UI/ScreenUI" unique_id=1345977558]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 650.0
+offset_right = 120.0
+offset_bottom = 673.0
+text = "ENERGY: 3/3"
+
+[node name="EndTurnButton" type="Button" parent="UI/ScreenUI" unique_id=600163873]
+layout_mode = 0
+offset_left = 1080.0
+offset_top = 620.0
+offset_right = 1240.0
+offset_bottom = 675.0
+text = "FINE FASE"
+
+[node name="ResultLabel" type="Label" parent="UI/ScreenUI" unique_id=928609833]
+layout_mode = 0
+offset_left = 490.0
+offset_top = 250.0
+offset_right = 790.0
+offset_bottom = 273.0
+text = "YOU WIN!"
+
+[node name="DeckLabel" type="Label" parent="UI/ScreenUI" unique_id=1227124246]
+layout_mode = 0
+offset_left = 1100.0
+offset_top = 20.0
+offset_right = 1168.0
+offset_bottom = 43.0
+text = "DECK: 10"
+

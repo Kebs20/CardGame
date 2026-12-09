@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dtnq25heinl34"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_bt24i"]
+[ext_resource type="PackedScene" uid="uid://cgp5oxhtfy2a" path="res://Game/Units/Human_Archer/human_archer_unit.tscn" id="2_t6b1o"]
+
+[resource]
+script = ExtResource("1_bt24i")
+card_name = "Archer"
+description = "Support. Solo/FRONT: lane. BACK dietro un alleato: bersaglio casuale. Lane nemica vuota: Hero."
+attack = 2
+health = 1
+cost = 2
+summon_scene = ExtResource("2_t6b1o")
+placement_rule = 1
+combat_type = 1
+attack_priority = 0
+metadata/_custom_type_script = "uid://d1wmi85hsm1u0"

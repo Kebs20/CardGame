@@ -1,0 +1,136 @@
+{
+  "dice_grab": [
+    "res://Game/Sounds/BoardPack/dice_grab.wav"
+  ],
+  "dice_shake": [
+    "res://Game/Sounds/BoardPack/dice_shake_2.wav",
+    "res://Game/Sounds/BoardPack/dice_shake_3.wav",
+    "res://Game/Sounds/BoardPack/dice_shake_4.wav"
+  ],
+  "dice_roll": [
+    "res://Game/Sounds/BoardPack/dice_roll_1.wav",
+    "res://Game/Sounds/BoardPack/dice_roll_2.wav",
+    "res://Game/Sounds/BoardPack/dice_roll_3.wav",
+    "res://Game/Sounds/BoardPack/dice_roll_4.wav"
+  ],
+  "dice_land": [
+    "res://Game/Sounds/BoardPack/wood_small_drop.wav",
+    "res://Game/Sounds/BoardPack/chips_place_1.wav",
+    "res://Game/Sounds/BoardPack/chips_place_2.wav"
+  ],
+  "draw": [
+    "res://Game/Sounds/BoardPack/card_draw_1.wav",
+    "res://Game/Sounds/BoardPack/card_draw_2.wav",
+    "res://Game/Sounds/BoardPack/card_draw_3.wav"
+  ],
+  "fan": [
+    "res://Game/Sounds/BoardPack/card_fan.wav",
+    "res://Game/Sounds/BoardPack/card_fan_2.wav"
+  ],
+  "card_play": [
+    "res://Game/Sounds/BoardPack/chips_place_1.wav",
+    "res://Game/Sounds/BoardPack/chips_place_2.wav",
+    "res://Game/Sounds/BoardPack/chips_place_3.wav"
+  ],
+  "structure": [
+    "res://Game/Sounds/BoardPack/wood_small_hollow.wav",
+    "res://Game/Sounds/BoardPack/wood_small_drop.wav"
+  ],
+  "hover": [
+    "res://Game/Sounds/BoardPack/paper_move.wav"
+  ],
+  "click": [
+    "res://Game/Sounds/BoardPack/select_1.wav",
+    "res://Game/Sounds/BoardPack/select_2.wav",
+    "res://Game/Sounds/BoardPack/select_3.wav"
+  ],
+  "cancel": [
+    "res://Game/Sounds/BoardPack/cancel.wav"
+  ],
+  "turn": [
+    "res://Game/Sounds/BoardPack/harpsichord_chime_quick.wav"
+  ],
+  "victory": [
+    "res://Game/Sounds/BoardPack/harpsichord_level_complete.wav"
+  ],
+  "defeat": [
+    "res://Game/Sounds/BoardPack/harpsichord_defeated.wav"
+  ],
+  "heal": [
+    "res://Game/Sounds/BoardPack/heart_collect.wav"
+  ],
+  "buff": [
+    "res://Game/Sounds/BoardPack/gem_collect.wav"
+  ],
+  "blade": [
+    "res://Game/Sounds/BoardPack/sword_slice.wav",
+    "res://Game/Sounds/BoardPack/sword_light.wav",
+    "res://Game/Sounds/BoardPack/swipe.wav"
+  ],
+  "heavy": [
+    "res://Game/Sounds/BoardPack/harsh_thud.wav",
+    "res://Game/Sounds/BoardPack/punch_2.wav",
+    "res://Game/Sounds/BoardPack/kick.wav"
+  ],
+  "staff": [
+    "res://Game/Sounds/BoardPack/bamboo_drop.wav",
+    "res://Game/Sounds/BoardPack/whoosh_1.wav"
+  ],
+  "wing": [
+    "res://Game/Sounds/BoardPack/whoosh_1.wav",
+    "res://Game/Sounds/BoardPack/whoosh_2.wav"
+  ],
+  "sling": [
+    "res://Game/Sounds/BoardPack/elastic_twang.wav",
+    "res://Game/Sounds/BoardPack/throw.wav"
+  ],
+  "bite": [
+    "res://Game/Sounds/BoardPack/crunch_quick.wav",
+    "res://Game/Sounds/BoardPack/crunch.wav"
+  ],
+  "hiss": [
+    "res://Game/Sounds/BoardPack/air_burst.wav"
+  ],
+  "impact": [
+    "res://Game/Sounds/BoardPack/punch.wav",
+    "res://Game/Sounds/BoardPack/punch_2.wav",
+    "res://Game/Sounds/BoardPack/punch_3.wav"
+  ],
+  "metal_impact": [
+    "res://Game/Sounds/BoardPack/sword_clash.wav",
+    "res://Game/Sounds/BoardPack/sword_clash_2.wav"
+  ],
+  "arrow_impact": [
+    "res://Game/Sounds/BoardPack/cork_stabbed.wav"
+  ],
+  "spell_impact": [
+    "res://Game/Sounds/BoardPack/explosion_small.wav",
+    "res://Game/Sounds/BoardPack/explosion_quick.wav"
+  ],
+  "slime": [
+    "res://Game/Sounds/BoardPack/squelching_1.wav",
+    "res://Game/Sounds/BoardPack/squelching_2.wav",
+    "res://Game/Sounds/BoardPack/splat_quick.wav"
+  ],
+  "block": [
+    "res://Game/Sounds/BoardPack/metal_blunt_tap.wav",
+    "res://Game/Sounds/BoardPack/sword_clash.wav"
+  ],
+  "death": [
+    "res://Game/Sounds/BoardPack/fall_quick.wav",
+    "res://Game/Sounds/BoardPack/clothing_thud.wav"
+  ],
+  "creak": [
+    "res://Game/Sounds/BoardPack/foley_creak_1.wav"
+  ],
+  "glass": [
+    "res://Game/Sounds/BoardPack/glass_ping_small.wav",
+    "res://Game/Sounds/BoardPack/pottery_clang.wav"
+  ],
+  "water_loop": [
+    "res://Game/Sounds/BoardPack/water_babbling_loop.wav"
+  ],
+  "wind_loop": [
+    "res://Game/Sounds/BoardPack/ambient_wind.wav"
+  ]
+}

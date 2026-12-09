@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://bdvex4umnpoke"]
+
+[ext_resource type="Script" uid="uid://bor07a2rqplj3" path="res://Game/Units/unit_3d.gd" id="1_1u7nh"]
+[ext_resource type="Texture2D" uid="uid://doynbel8v7k6k" path="res://Game/Sprites/Slime/slime_attack.png" id="2_pgjgd"]
+[ext_resource type="Texture2D" uid="uid://xtmb5cqnnih5" path="res://Game/Sprites/Slime/slime_hit.png" id="4_vfkiq"]
+[ext_resource type="Texture2D" uid="uid://cd2344hu3iogk" path="res://Game/Sprites/Slime/slime_idle.png" id="5_03ryg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o4ckf"]
+atlas = ExtResource("2_pgjgd")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_btpxb"]
+atlas = ExtResource("2_pgjgd")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joo7e"]
+atlas = ExtResource("2_pgjgd")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_samye"]
+atlas = ExtResource("2_pgjgd")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0vw0"]
+atlas = ExtResource("2_pgjgd")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_auec3"]
+atlas = ExtResource("4_vfkiq")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psmv0"]
+atlas = ExtResource("4_vfkiq")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eaul8"]
+atlas = ExtResource("4_vfkiq")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s3rfa"]
+atlas = ExtResource("5_03ryg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54dxk"]
+atlas = ExtResource("5_03ryg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvu55"]
+atlas = ExtResource("5_03ryg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svti6"]
+atlas = ExtResource("5_03ryg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skm6t"]
+atlas = ExtResource("5_03ryg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ik31s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o4ckf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_btpxb")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_joo7e")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_samye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0vw0")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_auec3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psmv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eaul8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_auec3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eaul8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psmv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_auec3")
+}],
+"loop": 0,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 2.5,
+"texture": SubResource("AtlasTexture_s3rfa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54dxk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvu55")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svti6")
+}, {
+"duration": 2.5,
+"texture": SubResource("AtlasTexture_skm6t")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+}]
+
+[node name="SlimeUnit" type="Node3D" unique_id=801618273]
+script = ExtResource("1_1u7nh")
+attack_hit_frame = 3
+body_target_height = 0.62
+body_reference_height_px = 12.0
+
+[node name="Sprite" type="AnimatedSprite3D" parent="." unique_id=1328399195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+offset = Vector2(0, 10)
+pixel_size = 0.03
+billboard = 1
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_ik31s")
+animation = &"hit"
+autoplay = "idle"
+frame = 6
+frame_progress = 1.0
+
+[node name="StatsLabel" type="Label3D" parent="." unique_id=1573177733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98, 0)
+text = "2 / 3"

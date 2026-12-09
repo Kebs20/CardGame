@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://sjnr8htr8di4"]
+
+[ext_resource type="Script" uid="uid://b1mpixyl3sqvh" path="res://Game/General/lane_slot_3d.gd" id="1_a3yxt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ik31s"]
+size = Vector3(1.1, 0.03, 1.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ik31s"]
+size = Vector3(1.1, 0.18, 1.1)
+
+[node name="LaneSlot3D" type="Area3D" unique_id=1289946957]
+script = ExtResource("1_a3yxt")
+
+[node name="SlotMesh" type="MeshInstance3D" parent="." unique_id=117156832]
+mesh = SubResource("BoxMesh_ik31s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1608804572]
+shape = SubResource("BoxShape3D_ik31s")
+
+[node name="SpawnPoint" type="Marker3D" parent="." unique_id=1187644037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 0)

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://p6u8bwc1yja0"]
+
+[ext_resource type="Script" uid="uid://d1wmi85hsm1u0" path="res://Game/Cards/card_data.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://Game/Units/structure_unit_3d.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_script")
+card_name = "Spore Tower"
+description = "Dopo il combat: 1 danno alla prima creatura nemica della lane."
+card_type = 1
+health = 4
+cost = 2
+summon_scene = ExtResource("2_scene")
+structure_effect = 2
+effect_value = 1

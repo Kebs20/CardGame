@@ -1,0 +1,120 @@
+{
+  "order": 16,
+  "source": "72v+Sx.gif",
+  "id": "frill_trickster",
+  "faction": 0,
+  "idle_frames": 6,
+  "attack_frames": 12,
+  "duration_ms": 100,
+  "cell_size": 320,
+  "resampled": false,
+  "idle_center": 640,
+  "attack_center": 951,
+  "hit_frame": 5,
+  "body_pixels": 96,
+  "height": 0.88,
+  "flying": false,
+  "source_crop_origins": {
+    "idle": [
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        0
+      ]
+    ],
+    "attack": [
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ],
+      [
+        791,
+        0
+      ]
+    ]
+  },
+  "source_frame_indices": {
+    "idle": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "attack": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "extraction_revision": 15
+}

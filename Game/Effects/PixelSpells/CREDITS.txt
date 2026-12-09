@@ -1,0 +1,6 @@
+Super Pixel Effects Gigapack (Free Version) v2.9.0
+Pixel Art Assets - Will Tice / unTied Games
+https://untiedgames.com
+Used as part of this game. Do not redistribute as a standalone asset pack.
+Selected atlases are byte-for-byte copies of the supplied pack.
+Native animation timing: 15 frames per second.
